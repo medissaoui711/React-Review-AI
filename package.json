@@ -24,9 +24,9 @@
     "jose": "6.1.0"
   },
   "devDependencies": {
-    "@modelcontextprotocol/client": "2.4.0",
-    "cf": "1.0.0-beta.30",
-    "@cloudflare/vite-plugin": "2.0.0-beta.v.15",
-    "vite": "8.3.8"
+    "@modelcontextprotocol/client": "2.5.0",
+    "cf": "1.0.0-rc.9",
+    "@cloudflare/vite-plugin": "2.0.0-rc.10",
+    "vite": "8.4.2"
   }
 }
